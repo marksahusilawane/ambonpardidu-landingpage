@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambon Pardidu | Jasa Drone & Dokumentasi Udara Ambon Maluku</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fff1f1',
+                            100: '#ffe1e1',
+                            500: '#ff2b2b',
+                            600: '#e61e1e',
+                            700: '#cc1111',
+                            900: '#800000',
+                        },
+                        dark: {
+                            bg: '#0a0d14',
+                            card: '#121722',
+                            border: '#1e2638',
+                            lightCard: '#1a2234'
+                        }
+                    },
+                    boxShadow: {
+                        'neon-red': '0 0 25px rgba(255, 43, 43, 0.35)',
+                        'neon-red-lg': '0 0 40px rgba(255, 43, 43, 0.5)',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 4s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0d14;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #232d42;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff2b2b;
+        }
+        .glass-panel {
+            background: rgba(18, 23, 34, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-nav {
+            background: rgba(10, 13, 20, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #ff8e8e 50%, #ff2b2b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .radar-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-dark-bg text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-800/60 transition-all duration-300" id="main-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <img src="WhatsApp Image 2026-07-05 at 13.21.55.jpeg" 
+                         alt="Logo Ambon Pardidu" 
+                         class="w-12 h-12 rounded-full border-2 border-brand-500 object-cover shadow-neon-red group-hover:scale-110 transition-transform duration-300"
+                         onerror="this.onerror=null; this.src='https://placehold.co/200x200/0a0d14/ff2b2b?text=AMBON+PARDIDU';">
+                    <div>
+                        <span class="text-xl font-extrabold tracking-wider text-white flex items-center gap-1">
+                            AMBON<span class="text-brand-500">PARDIDU</span>
+                        </span>
+                        <span class="block text-[10px] text-slate-400 font-medium tracking-widest uppercase -mt-1">Drone • Touring • Creative</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#layanan" class="hover:text-brand-500 transition-colors">Layanan</a>
+                    <a href="#harga" class="hover:text-brand-500 transition-colors">Paket Harga</a>
+                    <a href="#kalkulator" class="hover:text-brand-500 transition-colors">Kalkulator Budget</a>
+                    <a href="#portofolio" class="hover:text-brand-500 transition-colors">Portofolio</a>
+                    <a href="#armada" class="hover:text-brand-500 transition-colors">Armada</a>
+                    <a href="#faq" class="hover:text-brand-500 transition-colors">FAQ</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="https://wa.me/6281247909747?text=Halo%20Ambon%20Pardidu,%20saya%20ingin%20konsultasi%20jasa%20drone." 
+                       target="_blank"
+                       class="relative inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-brand-500 rounded-xl overflow-hidden shadow-neon-red hover:bg-brand-600 transition-all duration-300 hover:scale-105 group">
+                        <i class="fa-brands fa-whatsapp text-lg mr-2 group-hover:rotate-12 transition-transform"></i>
+                        <span>Hubungi WhatsApp</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button type="button" id="mobile-menu-btn" aria-label="Buka Menu Navigation" class="md:hidden text-slate-300 hover:text-white p-2 rounded-lg bg-slate-800/50 border border-slate-700">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div class="hidden md:hidden glass-panel border-t border-slate-800 px-4 pt-4 pb-6 space-y-3" id="mobile-menu">
+            <a href="#layanan" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-brand-500 font-medium">Layanan Kami</a>
+            <a href="#harga" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-brand-500 font-medium">Paket Harga</a>
+            <a href="#kalkulator" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-brand-500 font-medium">Kalkulator Estimasi</a>
+            <a href="#portofolio" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-brand-500 font-medium">Portofolio & Galeri</a>
+            <a href="#armada" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-brand-500 font-medium">Armada Drone</a>
+            <a href="#faq" class="block px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-brand-500 font-medium">FAQ</a>
+            <div class="pt-2">
+                <a href="https://wa.me/6281247909747?text=Halo%20Ambon%20Pardidu,%20saya%20ingin%20konsultasi%20jasa%20drone." 
+                   target="_blank" 
+                   class="w-full flex items-center justify-center py-3 bg-brand-500 text-white font-semibold rounded-xl shadow-neon-red">
+                    <i class="fa-brands fa-whatsapp text-lg mr-2"></i> Hubungi 081247909747
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen pt-28 pb-16 flex items-center justify-center overflow-hidden radar-grid">
+        <!-- Ambient Glow Effects -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-500/15 rounded-full blur-[140px] pointer-events-none"></div>
+        <div class="absolute -bottom-20 right-10 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <!-- Background Video Simulation Overlay -->
+        <div class="absolute inset-0 z-0 opacity-30">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Keindahan Alam Ambon Drone" 
+                 class="w-full h-full object-cover object-center scale-105 animate-pulse-slow">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-dark-bg/70 to-dark-bg/40"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center pt-8">
+            <!-- Badge with New Logo Icon -->
+            <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full glass-panel border border-brand-500/40 text-slate-200 text-xs sm:text-sm font-semibold mb-6 shadow-neon-red">
+                <img src="WhatsApp Image 2026-07-05 at 13.21.55.jpeg" alt="Logo Badge" class="w-7 h-7 rounded-full border border-brand-500 object-cover" onerror="this.style.display='none'">
+                <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
+                <span>Drone • Touring • Photographer • Konten Kreator</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+                Jelajah Ambon. <br class="hidden sm:inline">
+                <span class="gradient-text">Abadikan Momen dari Udara.</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto font-normal leading-relaxed mb-8">
+                Layanan drone profesional di Ambon & Maluku untuk <strong>Properti, Event, Wedding, Company Profile, Drone Mapping,</strong> dan Konten Pariwisata Sinematik 4K.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                <button onclick="openBookingModal()" class="w-full sm:w-auto px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-2xl shadow-neon-red-lg transition-all duration-300 hover:scale-105 flex items-center justify-center gap-3 text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Pesan Jasa Drone Sekarang</span>
+                </button>
+                <a href="#harga" class="w-full sm:w-auto px-8 py-4 glass-panel hover:bg-slate-800/80 text-slate-200 font-semibold rounded-2xl border border-slate-700 transition-all duration-300 flex items-center justify-center gap-2 text-base">
+                    <i class="fa-solid fa-tags text-brand-500"></i>
+                    <span>Lihat Paket Harga</span>
+                </a>
+            </div>
+
+            <!-- Trust Indicators / Features Pills -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto pt-6 border-t border-slate-800/80">
+                <div class="p-3 rounded-xl glass-panel text-center">
+                    <p class="text-brand-500 font-extrabold text-xl sm:text-2xl">4K Ultra HD</p>
+                    <p class="text-xs text-slate-400 mt-1">Kualitas Video Tinggi</p>
+                </div>
+                <div class="p-3 rounded-xl glass-panel text-center">
+                    <p class="text-brand-500 font-extrabold text-xl sm:text-2xl">Licensed</p>
+                    <p class="text-xs text-slate-400 mt-1">Pilot Berpengalaman</p>
+                </div>
+                <div class="p-3 rounded-xl glass-panel text-center">
+                    <p class="text-brand-500 font-extrabold text-xl sm:text-2xl">360° & FPV</p>
+                    <p class="text-xs text-slate-400 mt-1">Teknologi Modern</p>
+                </div>
+                <div class="p-3 rounded-xl glass-panel text-center">
+                    <p class="text-brand-500 font-extrabold text-xl sm:text-2xl">Termurah</p>
+                    <p class="text-xs text-slate-400 mt-1">Mulai Rp 350.000</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="layanan" class="py-20 relative bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-brand-500 mb-2">Layanan Profesional Kami</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Solusi Dokumentasi & Pemetaan Udara Terlengkap</p>
+                <div class="w-20 h-1 bg-brand-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-2xl mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Penjualan & Penyewaan Tanah / Properti</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Tampilkan batas tanah, luas lahan, serta keunggulan lokasi properti Anda dari sudut pandang udara untuk meningkatkan daya tarik investor & pembeli.
+                    </p>
+                    <button onclick="selectService('Penjualan/Penyewaan Properti & Lahan')" class="inline-flex items-center text-xs font-bold text-brand-500 hover:text-brand-600 gap-1">
+                        Pesan Layanan Ini <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </button>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-2xl mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Dokumentasi Event & Konser</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Merekam kemeriahan acara outdoor, festival budaya Maluku, olahraga, konser, serta perayaan komunitas dengan shoot sinematik memukau.
+                    </p>
+                    <button onclick="selectService('Dokumentasi Event & Acara')" class="inline-flex items-center text-xs font-bold text-brand-500 hover:text-brand-600 gap-1">
+                        Pesan Layanan Ini <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </button>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-2xl mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-ring"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Wedding & Pre-Wedding Cinematic</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Abadikan momen sakral pernikahan dan keindahan foto pre-wedding Anda berlatarkan pantai dan pesona alam Maluku yang romantis.
+                    </p>
+                    <button onclick="selectService('Wedding & Pre-Wedding')" class="inline-flex items-center text-xs font-bold text-brand-500 hover:text-brand-600 gap-1">
+                        Pesan Layanan Ini <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </button>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-2xl mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Company Profile & Industri</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Video profesional pendukung branding perusahaan, fasilitas pabrik, instansi pemerintah, dan proyek konstruksi di wilayah Ambon & sekitarnya.
+                    </p>
+                    <button onclick="selectService('Company Profile Perusahaan')" class="inline-flex items-center text-xs font-bold text-brand-500 hover:text-brand-600 gap-1">
+                        Pesan Layanan Ini <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </button>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-2xl mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Drone Mapping & Fotogrametri</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Pemetaan lahan, Orthophoto presisi tinggi, pembuatan peta topografi 2D/3D untuk kebutuhan tata ruang, teknis, dan perencanaan survei.
+                    </p>
+                    <button onclick="selectService('Drone Mapping & Survey Lahan')" class="inline-flex items-center text-xs font-bold text-brand-500 hover:text-brand-600 gap-1">
+                        Pesan Layanan Ini <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </button>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="glass-panel p-8 rounded-2xl hover:border-brand-500/50 transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-2xl mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-umbrella-beach"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Konten Promosi Pariwisata</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        Visualisasi destinasi wisata, resort, penginapan, dan promosi keindahan pulau-pulau eksotis Maluku untuk kebutuhan media sosial & iklan.
+                    </p>
+                    <button onclick="selectService('Promosi Pariwisata & Resort')" class="inline-flex items-center text-xs font-bold text-brand-500 hover:text-brand-600 gap-1">
+                        Pesan Layanan Ini <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="harga" class="py-20 bg-dark-card border-y border-slate-800 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-brand-500 mb-2">Penawaran Transparan</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Pilih Paket Sesuai Kebutuhan Anda</p>
+                <p class="text-slate-400 mt-2 text-sm">Tanpa biaya tersembunyi. Hasil berkualitas sinematik dengan harga terjangkau.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Basic Plan -->
+                <div class="glass-panel p-8 rounded-3xl border border-slate-800 flex flex-col justify-between hover:border-slate-700 transition-all">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-800/80 px-3 py-1 rounded-full">Hemat</span>
+                            <i class="fa-solid fa-feather text-brand-500 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">BASIC</h3>
+                        <p class="text-xs text-slate-400 mb-6">Cocok untuk dokumentasi singkat, properti sederhana & medsos.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-extrabold text-white">Rp 350.000</span>
+                            <span class="text-xs text-slate-400 block mt-1">/ Sesi Terbang</span>
+                        </div>
+
+                        <ul class="space-y-4 text-sm text-slate-300 mb-8">
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Video Udara 1:30 Menit (HD / 4K)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>10 Foto Udara Resolusi Tinggi</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Pilot Drone Berpengalaman</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Editing Cinematic Standard</span>
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-500">
+                                <i class="fa-solid fa-circle-xmark"></i>
+                                <span>Kamera Tambahan / Osmo 360</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="orderPackage('Paket BASIC', 'Rp 350.000')" class="w-full py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold transition-all text-sm flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>Pesan Paket Basic</span>
+                    </button>
+                </div>
+
+                <!-- Standard Plan (Featured) -->
+                <div class="glass-panel p-8 rounded-3xl border-2 border-brand-500 relative flex flex-col justify-between shadow-neon-red scale-105 bg-dark-lightCard z-10">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-500 text-white text-xs font-extrabold px-4 py-1.5 rounded-full uppercase tracking-wider shadow-md">
+                        🔥 Paling Populer
+                    </div>
+                    
+                    <div>
+                        <div class="flex justify-between items-center mb-4 mt-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-500 bg-brand-500/10 px-3 py-1 rounded-full">Best Value</span>
+                            <i class="fa-solid fa-bolt text-brand-500 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">STANDARD</h3>
+                        <p class="text-xs text-slate-300 mb-6">Pilihan paling pas untuk event, prewedding, & promosi usaha.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-extrabold text-white">Rp 600.000</span>
+                            <span class="text-xs text-slate-400 block mt-1">/ Sesi Dokumentasi</span>
+                        </div>
+
+                        <ul class="space-y-4 text-sm text-slate-200 mb-8">
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Video Sinematik 2 Menit</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span><strong>Drone + DJI Osmo 360</strong></span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>10+ Foto Udara Pilihan</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Professional Colour Grading</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Bebas Pengambilan Sesi Darat</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="orderPackage('Paket STANDARD', 'Rp 600.000')" class="w-full py-4 px-6 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-extrabold transition-all text-sm shadow-neon-red flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Pesan Paket Standard</span>
+                    </button>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="glass-panel p-8 rounded-3xl border border-slate-800 flex flex-col justify-between hover:border-slate-700 transition-all">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-800/80 px-3 py-1 rounded-full">Custom / Pro</span>
+                            <i class="fa-solid fa-crown text-brand-500 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">PREMIUM</h3>
+                        <p class="text-xs text-slate-400 mb-6">Untuk Mapping, Company Profile skala besar & Wedding Full Day.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-3xl font-extrabold text-white">Hubungi Kami</span>
+                            <span class="text-xs text-slate-400 block mt-1">Negosiasi Sesuai Brief Projek</span>
+                        </div>
+
+                        <ul class="space-y-4 text-sm text-slate-300 mb-8">
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Durasi Terbang & Shooting Menyesuaikan</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Armada Drone Professional / Mapping</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Peta Orthophoto / Kontur Topografi</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Tim Full Crew (Pilot + Camera Operator)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-brand-500"></i>
+                                <span>Revisi Editing Lengkap</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="orderPackage('Paket PREMIUM / Custom', 'Custom Quote')" class="w-full py-3.5 px-6 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold transition-all text-sm flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>Diskusi via WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Budget Estimator Calculator -->
+    <section id="kalkulator" class="py-20 bg-dark-bg relative radar-grid">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-brand-500/20 shadow-neon-red">
+                <div class="text-center mb-8">
+                    <span class="text-brand-500 font-extrabold text-xs tracking-widest uppercase bg-brand-500/10 px-3 py-1 rounded-full">Fitur Interaktif</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-3">Simulasi & Kalkulator Biaya</h2>
+                    <p class="text-slate-400 text-sm mt-2">Hitung perkiraan harga jasa drone Anda secara instan di bawah ini.</p>
+                </div>
+
+                <form id="calc-form" class="space-y-6" onsubmit="event.preventDefault(); updateCalculator();">
+                    <!-- Service Type Select -->
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">1. Pilih Jenis Layanan</label>
+                        <select id="calc-service" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition-colors" onchange="updateCalculator()">
+                            <option value="350000" data-name="Dokumentasi Properti/Lahan">Dokumentasi Properti / Lahan (Standard)</option>
+                            <option value="400000" data-name="Dokumentasi Event">Dokumentasi Event / Acara Outdoor</option>
+                            <option value="500000" data-name="Wedding / Pre-Wedding">Wedding / Pre-Wedding Cinematic</option>
+                            <option value="750000" data-name="Company Profile">Company Profile & Instansi</option>
+                            <option value="900000" data-name="Drone Mapping & Survey">Drone Mapping & Survey Topografi</option>
+                        </select>
+                    </div>
+
+                    <!-- Location Distance -->
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">2. Lokasi Pengambilan Gambar</label>
+                        <select id="calc-location" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition-colors" onchange="updateCalculator()">
+                            <option value="0" data-loc="Area Kota Ambon">Kota Ambon (Tanpa Biaya Transport)</option>
+                            <option value="100000" data-loc="Kab. Maluku Tengah / Leihitu / Salahutu">Pulau Ambon Luar Kota (Leihitu / Salahutu / Liang / Natsepa) (+Rp 100k)</option>
+                            <option value="250000" data-loc="Pulau Saparua / Haruku">Pulau Haruku / Saparua (+Rp 250k transport sea ferry)</option>
+                            <option value="500000" data-loc="Pulau Seram / Banda / Luar Pulau">Pulau Seram / Banda / Kabupaten Lain (+Rp 500k+ akomodasi)</option>
+                        </select>
+                    </div>
+
+                    <!-- Addons / Extras Checkboxes -->
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-3">3. Layanan Tambahan (Opsional)</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/70 rounded-xl border border-slate-800 cursor-pointer hover:border-slate-700">
+                                <input type="checkbox" value="150000" id="addon-osmo" class="w-4 h-4 text-brand-500 rounded focus:ring-brand-500" onchange="updateCalculator()">
+                                <span class="text-sm text-slate-300">Tambahan Kamera Darat / Osmo (+Rp 150.000)</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/70 rounded-xl border border-slate-800 cursor-pointer hover:border-slate-700">
+                                <input type="checkbox" value="100000" id="addon-fast" class="w-4 h-4 text-brand-500 rounded focus:ring-brand-500" onchange="updateCalculator()">
+                                <span class="text-sm text-slate-300">Edit Cepat 24 Jam (+Rp 100.000)</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/70 rounded-xl border border-slate-800 cursor-pointer hover:border-slate-700">
+                                <input type="checkbox" value="200000" id="addon-4k" class="w-4 h-4 text-brand-500 rounded focus:ring-brand-500" onchange="updateCalculator()">
+                                <span class="text-sm text-slate-300">File Raw Master Full Resolution (+Rp 200.000)</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-900/70 rounded-xl border border-slate-800 cursor-pointer hover:border-slate-700">
+                                <input type="checkbox" value="150000" id="addon-revisi" class="w-4 h-4 text-brand-500 rounded focus:ring-brand-500" onchange="updateCalculator()">
+                                <span class="text-sm text-slate-300">Extra Video Format Reel/TikTok (+Rp 150.000)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Live Calculation Result -->
+                    <div class="pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div>
+                            <span class="text-xs text-slate-400 block uppercase tracking-wider font-semibold">Estimasi Total Biaya:</span>
+                            <span class="text-3xl sm:text-4xl font-extrabold text-brand-500" id="calc-total">Rp 350.000</span>
+                        </div>
+                        <button type="button" onclick="sendCalculatedBooking()" class="w-full sm:w-auto px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-bold rounded-xl shadow-neon-red transition-all flex items-center justify-center gap-2 text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Kirim Booking Estimasi ke WA</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portofolio" class="py-20 bg-dark-card border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-brand-500 mb-2">Hasil Karya Kami</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Galeri & Tangkapan Udara Maluku</p>
+                <p class="text-slate-400 mt-2 text-sm">Sudut pandang sinematik dari keindahan bahari, pembangunan, dan acara spesial di Ambon.</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="flex flex-wrap justify-center gap-2 mb-10">
+                <button onclick="filterGallery('all')" class="gallery-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-brand-500 text-white transition-all" data-filter="all">Semua</button>
+                <button onclick="filterGallery('alam')" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition-all" data-filter="alam">Pantai & Alam</button>
+                <button onclick="filterGallery('properti')" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition-all" data-filter="properti">Properti & Tanah</button>
+                <button onclick="filterGallery('event')" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition-all" data-filter="event">Event & Konser</button>
+                <button onclick="filterGallery('wedding')" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition-all" data-filter="wedding">Wedding</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item alam glass-panel rounded-2xl overflow-hidden group border border-slate-800 relative">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" 
+                             alt="Pantai Natsepa Drone View" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">ALAM & PANTAI</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white mb-1">Pesona Pesisir Pantai Natsepa</h4>
+                        <p class="text-slate-400 text-xs">Pengambilan foto & video panorama udara laut biru Ambon.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item properti glass-panel rounded-2xl overflow-hidden group border border-slate-800 relative">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
+                             alt="Properti Lahan Ambon Drone" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80"></div>
+                        <span class="absolute top-4 left-4 bg-blue-600/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">PROPERTI</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white mb-1">Survei Lahan Perumahan Passo</h4>
+                        <p class="text-slate-400 text-xs">Dokumentasi batas kavling & kontur lahan investasi tanah.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item event glass-panel rounded-2xl overflow-hidden group border border-slate-800 relative">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" 
+                             alt="Festival Musik & Acara Drone" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80"></div>
+                        <span class="absolute top-4 left-4 bg-purple-600/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">EVENT</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white mb-1">Konser Festival Musik Teluk Ambon</h4>
+                        <p class="text-slate-400 text-xs">Highlight crowd & panggung megah dari ketinggian 80m.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item wedding glass-panel rounded-2xl overflow-hidden group border border-slate-800 relative">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" 
+                             alt="Wedding Cinematic Drone" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80"></div>
+                        <span class="absolute top-4 left-4 bg-rose-500/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">WEDDING</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white mb-1">Prewedding Cinematic di Liang Beach</h4>
+                        <p class="text-slate-400 text-xs">Momen romantis pasangan berlatar pasir putih memukau.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item alam glass-panel rounded-2xl overflow-hidden group border border-slate-800 relative">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" 
+                             alt="Jembatan Merah Putih Drone" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80"></div>
+                        <span class="absolute top-4 left-4 bg-brand-500/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">LANDMARK</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white mb-1">Jembatan Merah Putih Sunset</h4>
+                        <p class="text-slate-400 text-xs">Ikon Kota Ambon dari sudut pandang drone malam & senja.</p>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item properti glass-panel rounded-2xl overflow-hidden group border border-slate-800 relative">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" 
+                             alt="Pemetaan Kebun & Lahan Drone" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-transparent opacity-80"></div>
+                        <span class="absolute top-4 left-4 bg-emerald-600/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">MAPPING</span>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-white mb-1">Pemetaan Lahan Perkebunan Maluku</h4>
+                        <p class="text-slate-400 text-xs">Hasil orthophoto presisi tinggi untuk survei tata wilayah.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment & Drone Fleet Showcase -->
+    <section id="armada" class="py-20 bg-dark-bg border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-brand-500 mb-2">Teknologi Terdepan</h2>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white">Armada & Alat Perekaman Kami</p>
+                <p class="text-slate-400 mt-2 text-sm">Menggunakan perangkat drone mutakhir untuk jaminan stabilitas & kualitas gambar jernih.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Gear 1 -->
+                <div class="glass-panel p-6 rounded-2xl border border-slate-800 text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-slate-800 flex items-center justify-center text-brand-500 text-3xl mx-auto mb-4">
+                        <i class="fa-solid fa-plane"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Drone Professional 4K</h3>
+                    <p class="text-xs text-brand-500 font-semibold mb-3">DJI Mavic Series</p>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Dilengkapi gimbal 3-axis anti-shake, sensor perekaman 4K 60fps, dan sinyal transmisi jauh hingga puluhan kilometer.
+                    </p>
+                </div>
+
+                <!-- Gear 2 -->
+                <div class="glass-panel p-6 rounded-2xl border border-slate-800 text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-slate-800 flex items-center justify-center text-brand-500 text-3xl mx-auto mb-4">
+                        <i class="fa-solid fa-camera-rotate"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">DJI Osmo 360 / Action</h3>
+                    <p class="text-xs text-brand-500 font-semibold mb-3">Dual Camera Ground Setup</p>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Untuk variasi footage darat sinematik, penangkapan momen immersive 360 derajat, dan dokumentasi rapat dari jarak dekat.
+                    </p>
+                </div>
+
+                <!-- Gear 3 -->
+                <div class="glass-panel p-6 rounded-2xl border border-slate-800 text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-slate-800 flex items-center justify-center text-brand-500 text-3xl mx-auto mb-4">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Software Mapping & Editing</h3>
+                    <p class="text-xs text-brand-500 font-semibold mb-3">Cinema Color Grading</p>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Pengolahan pasca-produksi menggunakan software profesional untuk warna yang tajam, stabilisasi video, & pemetaan akurat.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-dark-card border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-brand-500 mb-2">Paling Sering Ditanyakan</h2>
+                <p class="text-3xl font-extrabold text-white">Pertanyaan Umum (FAQ)</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="glass-panel rounded-2xl border border-slate-800 overflow-hidden">
+                    <button class="w-full text-left p-5 flex items-center justify-between font-bold text-white text-sm sm:text-base focus:outline-none" onclick="toggleFaq('faq1')">
+                        <span>Apakah Ambon Pardidu melayani penerbangan di luar Kota Ambon?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform" id="icon-faq1"></i>
+                    </button>
+                    <div id="faq1" class="hidden px-5 pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed border-t border-slate-800/50 pt-3">
+                        Ya, kami melayani operasional drone di seluruh wilayah Maluku termasuk Kabupaten Maluku Tengah (Leihitu, Salahutu, Saparua, Haruku, Seram), Banda, Tual, hingga pulau-pulau sekitarnya. Biaya penyesuaian transport & akomodasi akan dihitung secara transparan.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="glass-panel rounded-2xl border border-slate-800 overflow-hidden">
+                    <button class="w-full text-left p-5 flex items-center justify-between font-bold text-white text-sm sm:text-base focus:outline-none" onclick="toggleFaq('faq2')">
+                        <span>Berapa lama proses pengerjaan hasil video & foto?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform" id="icon-faq2"></i>
+                    </button>
+                    <div id="faq2" class="hidden px-5 pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed border-t border-slate-800/50 pt-3">
+                        File mentah (raw photos/videos) dapat diserahkan langsung setelah sesi shooting selesai. Untuk pengerjaan video editing cinematic & colour grading standard memerlukan waktu 1–3 hari kerja. Layanan *Fast Editing 24 Jam* juga tersedia.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="glass-panel rounded-2xl border border-slate-800 overflow-hidden">
+                    <button class="w-full text-left p-5 flex items-center justify-between font-bold text-white text-sm sm:text-base focus:outline-none" onclick="toggleFaq('faq3')">
+                        <span>Bagaimana jika kondisi cuaca hujan atau angin kencang saat hari H?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform" id="icon-faq3"></i>
+                    </button>
+                    <div id="faq3" class="hidden px-5 pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed border-t border-slate-800/50 pt-3">
+                        Keamanan penerbangan adalah prioritas utama. Jika terjadi hujan deras atau angin ekstrem yang membahayakan drone, jadwal pengambilan gambar dapat dijadwalkan ulang (*reschedule*) tanpa biaya tambahan sesuai kesepakatan bersama.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="glass-panel rounded-2xl border border-slate-800 overflow-hidden">
+                    <button class="w-full text-left p-5 flex items-center justify-between font-bold text-white text-sm sm:text-base focus:outline-none" onclick="toggleFaq('faq4')">
+                        <span>Format file apa saja yang akan diterima klien?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-500 transition-transform" id="icon-faq4"></i>
+                    </button>
+                    <div id="faq4" class="hidden px-5 pb-5 text-slate-400 text-xs sm:text-sm leading-relaxed border-t border-slate-800/50 pt-3">
+                        Anda akan menerima file video berkualitas MP4 (4K Ultra HD / Full HD) siap unggah ke Instagram/TikTok/YouTube, foto format JPG resolusi tinggi, serta file peta TIFF/GeoTIFF khusus untuk layanan Drone Mapping.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="py-16 relative overflow-hidden bg-gradient-to-r from-brand-900 via-dark-bg to-brand-900 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4">Siap Mengabadikan Momen dari Udara?</h2>
+            <p class="text-slate-300 text-base max-w-2xl mx-auto mb-8">
+                Konsultasikan kebutuhan dokumentasi, pemetaan, atau acara Anda sekarang secara gratis via WhatsApp!
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://wa.me/6281247909747?text=Halo%20Ambon%20Pardidu,%20saya%20ingin%20tanya%20jasa%20drone." 
+                   target="_blank"
+                   class="px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-extrabold rounded-2xl shadow-neon-red-lg transition-all flex items-center gap-3 text-base">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Chat WhatsApp (081247909747)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-slate-900 text-slate-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="WhatsApp Image 2026-07-05 at 13.21.55.jpeg" 
+                             alt="Logo Ambon Pardidu" 
+                             class="w-12 h-12 rounded-full border-2 border-brand-500 object-cover shadow-neon-red"
+                             onerror="this.onerror=null; this.src='https://placehold.co/200x200/0a0d14/ff2b2b?text=AMBON+PARDIDU';">
+                        <div>
+                            <span class="text-lg font-bold text-white tracking-wider block">AMBON PARDIDU</span>
+                            <span class="text-[10px] text-slate-400 tracking-widest uppercase">Ambon - Maluku</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-xs leading-relaxed max-w-sm mb-4">
+                        Jasa drone profesional, touring, fotografi & kreator konten terpercaya di Ambon, Maluku. Melayani perekaman video udara, dokumentasi event, wedding sinematik, serta pemetaan topografi.
+                    </p>
+                    <p class="text-xs text-brand-500 font-semibold">
+                        Jelajah Ambon • Abadikan Momen • Ceritakan Maluku
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4">Layanan Utama</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#layanan" class="hover:text-brand-500 transition-colors">Video Properti & Lahan</a></li>
+                        <li><a href="#layanan" class="hover:text-brand-500 transition-colors">Dokumentasi Event Outdoor</a></li>
+                        <li><a href="#layanan" class="hover:text-brand-500 transition-colors">Wedding Cinematic</a></li>
+                        <li><a href="#layanan" class="hover:text-brand-500 transition-colors">Company Profile</a></li>
+                        <li><a href="#layanan" class="hover:text-brand-500 transition-colors">Drone Mapping RTK</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4">Kontak Kami</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-brand-500"></i>
+                            <span>0812-4790-9747</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-brand-500"></i>
+                            <span>Kota Ambon, Maluku, Indonesia</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-clock text-brand-500"></i>
+                            <span>Senin - Minggu: 08.00 - 20.00 WIT</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-slate-900 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 Ambon Pardidu. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p class="text-slate-600">Dikembangkan untuk Kreator & Bisnis Maluku</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive WhatsApp Order Modal -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="glass-panel max-w-lg w-full rounded-3xl p-6 sm:p-8 border border-slate-700 relative shadow-neon-red animate-float">
+            <button onclick="closeBookingModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="mb-6 flex items-center gap-3">
+                <img src="WhatsApp Image 2026-07-05 at 13.21.55.jpeg" 
+                     alt="Logo Ambon Pardidu" 
+                     class="w-12 h-12 rounded-full border-2 border-brand-500 object-cover shadow-neon-red"
+                     onerror="this.onerror=null; this.src='https://placehold.co/200x200/0a0d14/ff2b2b?text=AP';">
+                <div>
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                        <span>Formulir Pemesanan Cepat</span>
+                    </h3>
+                    <p class="text-xs text-slate-400 mt-0.5">Lengkapi detail singkat untuk konfirmasi via WhatsApp.</p>
+                </div>
+            </div>
+
+            <form id="modal-form" class="space-y-4" onsubmit="handleModalSubmit(event)">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Nama Lengkap / Instansi</label>
+                    <input type="text" id="modal-name" required placeholder="Contoh: Bpk. Risakotta / PT Maluku Maju" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Pilih Paket / Layanan</label>
+                    <input type="text" id="modal-service" readonly class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-xs text-brand-500 font-bold">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Rencana Tanggal Pelaksanaan</label>
+                    <input type="date" id="modal-date" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Lokasi Kegiatan di Ambon / Maluku</label>
+                    <input type="text" id="modal-location" required placeholder="Contoh: Pantai Natsepa / Passo / Saparua" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Catatan Tambahan (Opsional)</label>
+                    <textarea id="modal-notes" rows="2" placeholder="Catatan khusus, durasi video yang diinginkan, dll." class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-brand-500"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 bg-brand-500 hover:bg-brand-600 text-white font-extrabold rounded-xl shadow-neon-red transition-all flex items-center justify-center gap-2 text-sm mt-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Kirim Pesan ke WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dynamic JavaScript Interactions -->
+    <script>
+        // Mobile Navigation Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if(mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-xl';
+            }
+        });
+
+        // FAQ Accordion Toggle Function
+        function toggleFaq(id) {
+            const el = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            if(el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                el.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Portfolio Gallery Filter
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const btns = document.querySelectorAll('.gallery-filter-btn');
+
+            btns.forEach(btn => {
+                if(btn.getAttribute('data-filter') === category) {
+                    btn.classList.add('bg-brand-500', 'text-white');
+                    btn.classList.remove('bg-slate-800', 'text-slate-300');
+                } else {
+                    btn.classList.remove('bg-brand-500', 'text-white');
+                    btn.classList.add('bg-slate-800', 'text-slate-300');
+                }
+            });
+
+            items.forEach(item => {
+                if(category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Calculator Logic
+        function updateCalculator() {
+            const serviceSelect = document.getElementById('calc-service');
+            const locationSelect = document.getElementById('calc-location');
+
+            const basePrice = parseInt(serviceSelect.value) || 0;
+            const locPrice = parseInt(locationSelect.value) || 0;
+
+            let extraPrice = 0;
+            if(document.getElementById('addon-osmo').checked) extraPrice += parseInt(document.getElementById('addon-osmo').value);
+            if(document.getElementById('addon-fast').checked) extraPrice += parseInt(document.getElementById('addon-fast').value);
+            if(document.getElementById('addon-4k').checked) extraPrice += parseInt(document.getElementById('addon-4k').value);
+            if(document.getElementById('addon-revisi').checked) extraPrice += parseInt(document.getElementById('addon-revisi').value);
+
+            const total = basePrice + locPrice + extraPrice;
+            document.getElementById('calc-total').innerText = 'Rp ' + total.toLocaleString('id-ID');
+        }
+
+        function sendCalculatedBooking() {
+            const serviceSelect = document.getElementById('calc-service');
+            const serviceName = serviceSelect.options[serviceSelect.selectedIndex].getAttribute('data-name');
+            const locationSelect = document.getElementById('calc-location');
+            const locationName = locationSelect.options[locationSelect.selectedIndex].getAttribute('data-loc');
+            const totalText = document.getElementById('calc-total').innerText;
+
+            let addons = [];
+            if(document.getElementById('addon-osmo').checked) addons.push('Kamera Darat / Osmo');
+            if(document.getElementById('addon-fast').checked) addons.push('Edit Cepat 24 Jam');
+            if(document.getElementById('addon-4k').checked) addons.push('File Raw Master');
+            if(document.getElementById('addon-revisi').checked) addons.push('Format Reels/TikTok');
+
+            let addonText = addons.length > 0 ? addons.join(', ') : 'Tanpa Add-on';
+
+            const message = `Halo Ambon Pardidu, saya telah menghitung estimasi biaya di website:\n\n` +
+                            `📌 *Layanan:* ${serviceName}\n` +
+                            `📍 *Lokasi:* ${locationName}\n` +
+                            `➕ *Add-on:* ${addonText}\n` +
+                            `💰 *Estimasi Total:* ${totalText}\n\n` +
+                            `Mohon informasi ketersediaan jadwal terbang. Terima kasih!`;
+
+            window.open(`https://wa.me/6281247909747?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // WhatsApp Modal Triggering Logic
+        function openBookingModal() {
+            document.getElementById('modal-service').value = "Konsultasi Umum Jasa Drone";
+            document.getElementById('booking-modal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.add('hidden');
+        }
+
+        function orderPackage(packageName, price) {
+            document.getElementById('modal-service').value = `${packageName} (${price})`;
+            document.getElementById('booking-modal').classList.remove('hidden');
+        }
+
+        function selectService(serviceTitle) {
+            document.getElementById('modal-service').value = `Layanan: ${serviceTitle}`;
+            document.getElementById('booking-modal').classList.remove('hidden');
+        }
+
+        function handleModalSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('modal-name').value;
+            const service = document.getElementById('modal-service').value;
+            const date = document.getElementById('modal-date').value;
+            const location = document.getElementById('modal-location').value;
+            const notes = document.getElementById('modal-notes').value || '-';
+
+            const message = `Halo Ambon Pardidu, saya ingin memesan jasa drone:\n\n` +
+                            `👤 *Nama/Instansi:* ${name}\n` +
+                            `📦 *Paket/Layanan:* ${service}\n` +
+                            `📅 *Tanggal:* ${date}\n` +
+                            `📍 *Lokasi:* ${location}\n` +
+                            `📝 *Catatan:* ${notes}\n\n` +
+                            `Mohon diproses untuk konfirmasi jadwal. Terima kasih!`;
+
+            closeBookingModal();
+            window.open(`https://wa.me/6281247909747?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Initialize calculator default
+        window.onload = function() {
+            updateCalculator();
+        };
+    </script>
+</body>
+</html>
